@@ -36,3 +36,9 @@ html.has-cursor,html.has-cursor a,html.has-cursor button{cursor:none}
   .cursor{display:none}
   html.has-cursor,html.has-cursor a,html.has-cursor button{cursor:auto}
 }
+
+/* repli sans WebGL : les tableaux s'empilent normalement, texte lisible */
+body.no-webgl .cine{height:auto}
+body.no-webgl .cine-pin{position:static;height:auto;display:block;padding:70px 0 30px}
+body.no-webgl .act{position:relative;opacity:1!important;transform:none!important;min-height:72svh;pointer-events:auto}
+body.no-webgl .glow{display:none}
