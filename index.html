@@ -15,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="stylesheet" href="assets/cine.css">
+  <link rel="stylesheet" href="assets/intro.css">
 </head>
 <body>
   <a class="skip" href="#miel">Aller au contenu</a>
@@ -22,6 +23,15 @@
   <canvas id="gl" aria-hidden="true"></canvas>
   <div class="glow" aria-hidden="true"></div>
   <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <p class="intro-kicker">Fouta Djallon · Guinée</p>
+      <p class="intro-logo">DJALLON<span>.</span></p>
+      <p class="intro-tag"><span>L’or pur</span> <span>des montagnes</span> <span>du Fouta Djallon.</span></p>
+      <div class="intro-bar"><i id="introBar"></i></div>
+      <button class="intro-skip" id="introSkip" type="button">Entrer</button>
+    </div>
+  </div>
 
   <header class="nav" id="nav">
     <a class="brand" href="#top" aria-label="DJALLON, retour en haut">DJALLON<span class="dot">.</span></a>
@@ -43,11 +53,11 @@
 
   <main id="top" class="site">
     <!-- SCÈNE CINÉMATIQUE AU SCROLL -->
-    <section class="cine" id="miel" aria-label="Le miel DJALLON en cinq tableaux">
+    <section class="cine" id="miel" aria-label="Le miel DJALLON raconté au scroll">
       <div class="cine-pin">
         <article class="act act-0" data-act="0">
           <p class="act-kicker">Fouta Djallon · Guinée</p>
-          <h1 id="heroTitle" class="act-title">Le miel<br>qui travaille<br><em>aussi dur que vous.</em></h1>
+          <h1 id="heroTitle" class="act-title">Le miel<br><em>des montagnes.</em></h1>
           <p class="act-sub">Récolté à la main à 1 200 mètres. Rien d’autre dans le pot.</p>
           <div class="act-cta">
             <a class="btn primary" href="#commander">Commander un pot</a>
@@ -55,26 +65,32 @@
           </div>
         </article>
 
-        <article class="act act-1" data-act="1">
-          <p class="act-kicker">01 — La récolte</p>
-          <h2 class="act-title">Récolté<br><em>à 1 200 m.</em></h2>
-          <p class="act-sub">Ruches relevées à l’aube, en pleine forêt du Fouta Djallon. Le miel va du rayon au pot, sans rien entre les deux.</p>
+        <article class="act act-1 dark" data-act="1">
+          <p class="act-kicker">01 — Fouta Djallon</p>
+          <h2 class="act-title">L’or des<br><em>montagnes.</em></h2>
+          <p class="act-sub">1 200 mètres d’altitude, des falaises à perte de vue et des forêts que personne ne traite.</p>
         </article>
 
-        <article class="act act-2" data-act="2">
-          <p class="act-kicker">02 — La ruche</p>
-          <h2 class="act-title">Rien d’autre<br><em>dans le pot.</em></h2>
-          <p class="act-sub">Pas de sucre. Pas de sirop. Pas de chauffage. Les abeilles butinent les fleurs sauvages des falaises.</p>
+        <article class="act act-2 dark" data-act="2">
+          <p class="act-kicker">02 — La nature</p>
+          <h2 class="act-title">Fleurs sauvages.<br><em>Rien d’autre.</em></h2>
+          <p class="act-sub">Les abeilles butinent la forêt, fleur après fleur. Le goût change avec la saison, comme le paysage.</p>
         </article>
 
-        <article class="act act-3" data-act="3">
-          <p class="act-kicker">03 — La texture</p>
-          <h2 class="act-title">Liquide ou crémeux&nbsp;?<br><em>Le même miel.</em></h2>
-          <p class="act-sub">Quand il fait frais, il cristallise : la preuve qu’il est cru. Un bain d’eau tiède et il redevient coulant.</p>
+        <article class="act act-3 dark" data-act="3">
+          <p class="act-kicker">03 — La ruche</p>
+          <h2 class="act-title">Récolté<br><em>à la main.</em></h2>
+          <p class="act-sub">Ruches relevées à l’aube, rayons découpés au couteau, miel coulé sans chauffage ni sirop.</p>
         </article>
 
-        <article class="act act-4" data-act="4">
-          <p class="act-kicker">04 — La boutique</p>
+        <article class="act act-4 dark" data-act="4">
+          <p class="act-kicker">04 — L’or liquide</p>
+          <h2 class="act-title">De l’or<br><em>liquide.</em></h2>
+          <p class="act-sub">100 % miel cru, sans sucre ajouté. S’il cristallise au frais, c’est qu’il est vrai.</p>
+        </article>
+
+        <article class="act act-5" data-act="5">
+          <p class="act-kicker">05 — La boutique</p>
           <h2 class="act-title">Prends un pot.<br><em>Ou deux.</em></h2>
           <p class="act-sub">500 g pour la cuisine, 1 kg pour la maison. Livraison offerte à Conakry dès deux pots.</p>
           <div class="act-cta">
@@ -83,10 +99,10 @@
           </div>
         </article>
 
-        <article class="act act-5" data-act="5">
+        <article class="act act-6" data-act="6">
           <p class="act-kicker">DJALLON</p>
           <h2 class="act-title">Le miel<br><em>des montagnes.</em></h2>
-          <p class="act-sub">Continue : la boutique, la récolte et la commande sont juste en dessous.</p>
+          <p class="act-sub">Touche un pot pour le faire tourner, puis commande en deux clics.</p>
         </article>
 
         <p class="cue" aria-hidden="true">Défiler<span></span></p>
@@ -100,6 +116,21 @@
         <h2 id="prodTitle">Trois façons de le goûter.</h2>
         <p>Un seul miel, trois formats. Livraison offerte à Conakry dès deux pots.</p>
       </header>
+      <div class="stage-wrap" data-reveal>
+        <canvas id="gl2" aria-label="Aperçu 3D du produit sélectionné"></canvas>
+        <div class="stage-ui">
+          <div class="stage-tabs" role="tablist" aria-label="Choisir un produit">
+            <button class="tab is-on" type="button" data-prod="pot-500">Pot 500 g</button>
+            <button class="tab" type="button" data-prod="pot-1kg">Pot 1 kg</button>
+            <button class="tab" type="button" data-prod="rayon">Rayon 400 g</button>
+          </div>
+          <div class="stage-info">
+            <p class="stage-price" id="stagePrice">75 000 GNF</p>
+            <p class="stage-hint">Glisse pour tourner · molette pour zoomer</p>
+            <button class="btn primary" type="button" id="stageAdd" data-add="pot-500">Ajouter au panier</button>
+          </div>
+        </div>
+      </div>
       <div class="grid">
         <article class="card" data-reveal>
           <div class="card-media"><img src="assets/hero.webp" width="480" height="643" alt="Pot de miel DJALLON 500 g" loading="lazy"><span class="tag">Le classique</span></div>
