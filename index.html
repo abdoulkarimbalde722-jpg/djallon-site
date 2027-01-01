@@ -3,235 +3,288 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>DJALLON — Le miel des montagnes</title>
-  <meta name="description" content="Miel de forêt du Fouta Djallon, récolté à la main à 1 200 m d’altitude. Pot 500 g, 1 kg ou rayon de miel. Livraison à Conakry en 24 h.">
-  <meta name="theme-color" content="#F3ECDD">
-  <meta property="og:title" content="DJALLON — Le miel des montagnes">
-  <meta property="og:description" content="Miel de forêt du Fouta Djallon, récolté à la main. Rien d’autre dans le pot.">
+  <title>DJALLON — L’or pur des montagnes du Fouta Djallon</title>
+  <meta name="description" content="DJALLON, miel naturel du Fouta Djallon récolté à la main en Guinée. Miel 500 g, 1 kg et rayon de miel 400 g. Livraison à Conakry et dans les régions. Commande par WhatsApp.">
+  <meta name="theme-color" content="#090806">
+  <meta property="og:title" content="DJALLON — L’or pur des montagnes du Fouta Djallon">
+  <meta property="og:description" content="Découvrez l’authenticité d’un miel venu des terres majestueuses de Guinée.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://djallon.abdoulkarimbalde722.workers.dev/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/styles.css">
-  <link rel="stylesheet" href="assets/cine.css">
-  <link rel="stylesheet" href="assets/intro.css">
 </head>
 <body>
-  <a class="skip" href="#miel">Aller au contenu</a>
+  <a class="skip" href="#accueil">Aller au contenu</a>
   <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
-  <canvas id="gl" aria-hidden="true"></canvas>
-  <div class="glow" aria-hidden="true"></div>
   <div class="cursor" id="cursor" aria-hidden="true"></div>
-  <div class="intro" id="intro" aria-hidden="true">
-    <div class="intro-inner">
-      <p class="intro-kicker">Fouta Djallon · Guinée</p>
-      <p class="intro-logo">DJALLON<span>.</span></p>
-      <p class="intro-tag"><span>L’or pur</span> <span>des montagnes</span> <span>du Fouta Djallon.</span></p>
-      <div class="intro-bar"><i id="introBar"></i></div>
-      <button class="intro-skip" id="introSkip" type="button">Entrer</button>
-    </div>
-  </div>
 
   <header class="nav" id="nav">
-    <a class="brand" href="#top" aria-label="DJALLON, retour en haut">DJALLON<span class="dot">.</span></a>
+    <a class="brand" href="#accueil" aria-label="DJALLON, retour en haut">DJALLON<span>.</span></a>
     <nav class="links" id="links" aria-label="Navigation principale">
-      <a href="#miel">Le miel</a>
-      <a href="#recolte">La récolte</a>
-      <a href="#livraison">Livraison</a>
-      <a class="nav-cta" href="#commander">Commander</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#histoire">Histoire</a>
+      <a href="#origine">Origine</a>
     </nav>
     <div class="nav-tools">
-      <button class="cart-btn" id="cartOpen" aria-label="Ouvrir le panier">
+      <button class="cart-btn" id="cartOpen" type="button" aria-label="Ouvrir le panier">
         Panier <span class="cart-count" id="cartCount">0</span>
       </button>
-      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="links">
-        <span></span><span></span>
-      </button>
+      <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
     </div>
   </header>
 
-  <main id="top" class="site">
-    <!-- SCÈNE CINÉMATIQUE AU SCROLL -->
-    <section class="cine" id="miel" aria-label="Le miel DJALLON raconté au scroll">
-      <div class="cine-pin">
-        <article class="act act-0" data-act="0">
-          <p class="act-kicker">Fouta Djallon · Guinée</p>
-          <h1 id="heroTitle" class="act-title">Le miel<br><em>des montagnes.</em></h1>
-          <p class="act-sub">Récolté à la main à 1 200 mètres. Rien d’autre dans le pot.</p>
-          <div class="act-cta">
-            <a class="btn primary" href="#commander">Commander un pot</a>
-            <a class="btn ghost" href="#boutique">Voir le miel</a>
-          </div>
-        </article>
-
-        <article class="act act-1 dark" data-act="1">
-          <p class="act-kicker">01 — Fouta Djallon</p>
-          <h2 class="act-title">L’or des<br><em>montagnes.</em></h2>
-          <p class="act-sub">1 200 mètres d’altitude, des falaises à perte de vue et des forêts que personne ne traite.</p>
-        </article>
-
-        <article class="act act-2 dark" data-act="2">
-          <p class="act-kicker">02 — La nature</p>
-          <h2 class="act-title">Fleurs sauvages.<br><em>Rien d’autre.</em></h2>
-          <p class="act-sub">Les abeilles butinent la forêt, fleur après fleur. Le goût change avec la saison, comme le paysage.</p>
-        </article>
-
-        <article class="act act-3 dark" data-act="3">
-          <p class="act-kicker">03 — La ruche</p>
-          <h2 class="act-title">Récolté<br><em>à la main.</em></h2>
-          <p class="act-sub">Ruches relevées à l’aube, rayons découpés au couteau, miel coulé sans chauffage ni sirop.</p>
-        </article>
-
-        <article class="act act-4 dark" data-act="4">
-          <p class="act-kicker">04 — L’or liquide</p>
-          <h2 class="act-title">De l’or<br><em>liquide.</em></h2>
-          <p class="act-sub">100 % miel cru, sans sucre ajouté. S’il cristallise au frais, c’est qu’il est vrai.</p>
-        </article>
-
-        <article class="act act-5" data-act="5">
-          <p class="act-kicker">05 — La boutique</p>
-          <h2 class="act-title">Prends un pot.<br><em>Ou deux.</em></h2>
-          <p class="act-sub">500 g pour la cuisine, 1 kg pour la maison. Livraison offerte à Conakry dès deux pots.</p>
-          <div class="act-cta">
-            <button type="button" class="quick-add" data-add="pot-500"><b>500 g</b><span>75 000 GNF</span></button>
-            <button type="button" class="quick-add" data-add="pot-1kg"><b>1 kg</b><span>135 000 GNF</span></button>
-          </div>
-        </article>
-
-        <article class="act act-6" data-act="6">
-          <p class="act-kicker">DJALLON</p>
-          <h2 class="act-title">Le miel<br><em>des montagnes.</em></h2>
-          <p class="act-sub">Touche un pot pour le faire tourner, puis commande en deux clics.</p>
-        </article>
-
-        <p class="cue" aria-hidden="true">Défiler<span></span></p>
+  <main id="accueil">
+    <!-- 1. HERO -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/montagnes.webp" alt="" width="1376" height="768" fetchpriority="high">
       </div>
-    </section>
-
-    <!-- PRODUITS -->
-    <section class="products solid" id="boutique" aria-labelledby="prodTitle">
-      <header class="sec-head" data-reveal>
-        <p class="kicker">La boutique</p>
-        <h2 id="prodTitle">Trois façons de le goûter.</h2>
-        <p>Un seul miel, trois formats. Livraison offerte à Conakry dès deux pots.</p>
-      </header>
-      <div class="stage-wrap" data-reveal>
-        <canvas id="gl2" aria-label="Aperçu 3D du produit sélectionné"></canvas>
-        <div class="stage-ui">
-          <div class="stage-tabs" role="tablist" aria-label="Choisir un produit">
-            <button class="tab is-on" type="button" data-prod="pot-500">Pot 500 g</button>
-            <button class="tab" type="button" data-prod="pot-1kg">Pot 1 kg</button>
-            <button class="tab" type="button" data-prod="rayon">Rayon 400 g</button>
-          </div>
-          <div class="stage-info">
-            <p class="stage-price" id="stagePrice">75 000 GNF</p>
-            <p class="stage-hint">Glisse pour tourner · molette pour zoomer</p>
-            <button class="btn primary" type="button" id="stageAdd" data-add="pot-500">Ajouter au panier</button>
-          </div>
+      <canvas id="gl" aria-hidden="true"></canvas>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="kicker">Fouta Djallon · Guinée</p>
+        <h1 id="heroTitle">L’or pur <em>des montagnes</em> du Fouta&nbsp;Djallon</h1>
+        <p class="hero-sub">Découvrez l’authenticité d’un miel venu des terres majestueuses de Guinée.</p>
+        <div class="hero-cta">
+          <a class="btn gold" href="#boutique">Découvrir nos miels</a>
+          <a class="btn ghost" href="#histoire">Explorer notre histoire</a>
         </div>
       </div>
-      <div class="grid">
-        <article class="card" data-reveal>
-          <div class="card-media"><img src="assets/hero.webp" width="480" height="643" alt="Pot de miel DJALLON 500 g" loading="lazy"><span class="tag">Le classique</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>Pot 500 g</h3><span class="price">75 000 GNF</span></div>
-            <p>Miel de forêt, coulant, récolté en saison sèche.</p>
-            <button type="button" class="add" data-add="pot-500">Ajouter au panier</button>
-          </div>
-        </article>
-        <article class="card" data-reveal>
-          <div class="card-media"><img src="assets/sizes.webp" width="480" height="643" alt="Pot de miel DJALLON 1 kg" loading="lazy"><span class="tag">Le plus demandé</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>Pot 1 kg</h3><span class="price">135 000 GNF</span></div>
-            <p>Le format famille. 67 500 GNF le kilo, le meilleur prix.</p>
-            <button type="button" class="add" data-add="pot-1kg">Ajouter au panier</button>
-          </div>
-        </article>
-        <article class="card" data-reveal>
-          <div class="card-media"><img src="assets/comb.webp" width="480" height="643" alt="Rayon de miel DJALLON 400 g" loading="lazy"><span class="tag">Le brut</span></div>
-          <div class="card-body">
-            <div class="card-top"><h3>Rayon 400 g</h3><span class="price">95 000 GNF</span></div>
-            <p>Le morceau de cire tel quel, à croquer ou à laisser fondre.</p>
-            <button type="button" class="add" data-add="rayon">Ajouter au panier</button>
-          </div>
-        </article>
-      </div>
+      <p class="cue" aria-hidden="true">Défiler<span></span></p>
     </section>
 
-    <!-- LA RÉCOLTE -->
-    <section class="farm solid" id="recolte" aria-labelledby="farmTitle">
-      <figure class="farm-media" data-reveal>
-        <img src="assets/comb.webp" width="480" height="643" alt="Rayon de miel doré récolté dans les montagnes du Fouta Djallon" loading="lazy">
-      </figure>
-      <div class="farm-copy">
-        <p class="kicker" data-reveal>La récolte</p>
-        <h2 id="farmTitle" data-reveal>Des ruches au bord de la falaise.</h2>
-        <p data-reveal>Nos ruches sont posées sur les contreforts du Fouta Djallon, loin des champs traités. Les abeilles butinent les fleurs sauvages de la forêt : le goût change un peu chaque saison, comme le paysage.</p>
-        <p data-reveal>Chaque pot est rempli à la main, pesé et fermé d’un tissu de coton. Pas de chauffage, pas de mélange, pas de sirop.</p>
-        <dl class="stats">
-          <div data-reveal><dt data-count="1200">0</dt><dd>m d’altitude</dd></div>
-          <div data-reveal><dt data-count="72">0</dt><dd>h de la ruche au pot</dd></div>
-          <div data-reveal><dt data-count="0">0</dt><dd>g de sucre ajouté</dd></div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>L’or pur des montagnes</span><i>✦</i><span>Fouta Djallon · Guinée</span><i>✦</i><span>Récolté à la main</span><i>✦</i><span>100 % miel</span><i>✦</i>
+        <span>L’or pur des montagnes</span><i>✦</i><span>Fouta Djallon · Guinée</span><i>✦</i><span>Récolté à la main</span><i>✦</i><span>100 % miel</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- 2. LE FOUTA DJALLON -->
+    <section class="origine" id="origine" aria-labelledby="origTitle">
+      <div class="orig-media" data-parallax="0.1">
+        <img src="assets/img/montagnes.webp" alt="Les montagnes et les plateaux brumeux du Fouta Djallon à l’aube" width="1376" height="768" loading="lazy">
+      </div>
+      <div class="orig-copy">
+        <p class="kicker" data-reveal>Le Fouta Djallon</p>
+        <h2 id="origTitle" data-reveal>Là où la nature <em>révèle son or</em></h2>
+        <p data-reveal>Des plateaux et des falaises à perte de vue, des forêts que rien n’a abîmées, une lumière qui change à chaque heure. C’est dans ce relief du centre de la Guinée, à près de 1 200 mètres, que le miel DJALLON prend son goût.</p>
+        <p data-reveal>Un paysage, une saison, une récolte : chaque pot garde la trace de la terre qui l’a vu naître.</p>
+        <dl class="chips">
+          <div data-reveal><dt>1 200 m</dt><dd>d’altitude</dd></div>
+          <div data-reveal><dt>Fouta Djallon</dt><dd>Guinée</dd></div>
+          <div data-reveal><dt>Saison sèche</dt><dd>récolte</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- LIVRAISON -->
-    <section class="delivery solid" id="livraison" aria-labelledby="delTitle">
+    <!-- 3. LE MONDE DES ABEILLES -->
+    <section class="histoire" id="histoire" aria-labelledby="histTitle">
       <header class="sec-head" data-reveal>
-        <p class="kicker">Livraison &amp; paiement</p>
-        <h2 id="delTitle">Du pot à ta porte.</h2>
+        <p class="kicker">Le monde des abeilles</p>
+        <h2 id="histTitle">Un trésor <em>issu de la nature</em></h2>
+        <p>Du pollen sur une fleur sauvage au rayon que l’on découpe à la main : tout le miel DJALLON vient de là.</p>
       </header>
-      <div class="del-grid">
-        <article data-reveal><span>01</span><h3>Conakry · 24 h</h3><p>10 000 GNF, offerte dès deux pots. Paiement Orange Money, Wave ou à la livraison.</p></article>
-        <article data-reveal><span>02</span><h3>Régions · 48 à 72 h</h3><p>20 000 GNF par transporteur vers Kindia, Labé, Mamou et Kankan.</p></article>
-        <article data-reveal><span>03</span><h3>Commande WhatsApp</h3><p>Un message, un nom, une adresse. On confirme et on prépare ton colis le jour même.</p></article>
+      <div class="duo">
+        <figure class="duo-media tall" data-reveal data-parallax="0.06">
+          <img src="assets/img/abeille.webp" alt="Abeille couverte de pollen sur une fleur jaune sauvage" width="896" height="1200" loading="lazy">
+          <figcaption><span>01</span> Le butin</figcaption>
+        </figure>
+        <div class="duo-copy" data-reveal>
+          <h3>Fleurs sauvages, pollen, nectar.</h3>
+          <p>Les abeilles butinent les fleurs des forêts et des plateaux. Elles rapportent le nectar et le pollen à la ruche, puis le miel se forme dans les rayons, lentement.</p>
+          <p>Rien n’est ajouté, rien n’est forcé : le goût suit ce que la forêt offre chaque saison.</p>
+        </div>
+        <div class="duo-copy" data-reveal>
+          <h3>Le même miel, deux textures.</h3>
+          <p>Quand il fait frais, le miel peut cristalliser : c’est la preuve d’un miel brut. Un bain d’eau tiède le rend coulant à nouveau.</p>
+          <p>Liquide ou crémeux, c’est le même miel DJALLON.</p>
+        </div>
+        <figure class="duo-media tall" data-reveal data-parallax="0.06">
+          <img src="assets/comb.webp" alt="Rayon de miel doré prêt à être croqué" width="860" height="1152" loading="lazy">
+          <figcaption><span>02</span> Le rayon</figcaption>
+        </figure>
+      </div>
+
+      <!-- 4. LA RÉCOLTE -->
+      <div class="recolte" aria-labelledby="recTitle">
+        <figure class="rec-media" data-reveal>
+          <img src="assets/farm.webp" alt="Apiculteur auprès de ses ruches sur les hauteurs du Fouta Djallon" width="1200" height="896" loading="lazy">
+        </figure>
+        <div class="rec-copy">
+          <p class="kicker" data-reveal>La récolte</p>
+          <h2 id="recTitle" data-reveal>L’authenticité <em>à chaque goutte</em></h2>
+          <p data-reveal>Découvrez un univers où la nature, le savoir-faire et la passion se rencontrent autour du miel.</p>
+          <figure class="rec-inline" data-reveal>
+            <img src="assets/img/coule.webp" alt="Filet de miel doré s’écoulant du diable dans un pot ouvert" width="896" height="1200" loading="lazy">
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- COMMANDE -->
-    <section class="order solid" id="commander" aria-labelledby="orderTitle">
-      <div class="order-copy">
-        <p class="kicker">Commander</p>
-        <h2 id="orderTitle">Ton pot part aujourd’hui.</h2>
-        <p>Remplis tes coordonnées : ta commande s’ouvre dans WhatsApp, déjà écrite, il ne reste qu’à l’envoyer.</p>
-        <ul class="order-perks">
-          <li>Récolte décembre 2026</li>
-          <li>Paiement à la livraison possible à Conakry</li>
-          <li>Réponse en moins d’une heure, 7 j/7</li>
+    <!-- 5. BOUTIQUE -->
+    <section class="boutique" id="boutique" aria-labelledby="boutTitle">
+      <header class="sec-head center" data-reveal>
+        <p class="kicker">La boutique</p>
+        <h2 id="boutTitle">Trois formats, <em>un seul miel</em></h2>
+        <p>Choisis ton pot. Livraison à Conakry offerte dès deux articles.</p>
+      </header>
+      <div class="grid" id="shopGrid">
+        <article class="card" data-reveal data-product="miel-500">
+          <button class="card-media" type="button" data-detail="miel-500" aria-label="Voir le miel DJALLON 500 g en grand">
+            <img src="assets/hero.webp" alt="Pot de miel DJALLON 500 g en verre, couvercle en tissu écru" width="860" height="1152" loading="lazy">
+          </button>
+          <div class="card-body">
+            <p class="tag">500 g</p>
+            <h3>Miel DJALLON 500 g</h3>
+            <p class="price">75 000 GNF</p>
+            <p class="desc">Miel de forêt du Fouta Djallon, coulant, récolté à la main. Le format du quotidien.</p>
+            <div class="card-actions">
+              <button class="btn gold sm" type="button" data-add="miel-500">Ajouter au panier</button>
+              <button class="link-btn" type="button" data-detail="miel-500">Voir en détail</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card featured" data-reveal data-product="miel-1kg">
+          <button class="card-media" type="button" data-detail="miel-1kg" aria-label="Voir le miel DJALLON 1 kg en grand">
+            <img src="assets/sizes.webp" alt="Pots de miel DJALLON 500 g et 1 kg côte à côte" width="860" height="1152" loading="lazy">
+          </button>
+          <div class="card-body">
+            <p class="tag">1 kg · le plus demandé</p>
+            <h3>Miel DJALLON 1 kg</h3>
+            <p class="price">135 000 GNF</p>
+            <p class="desc">Le grand format pour la maison. Même miel, même ruche, meilleur prix au kilo.</p>
+            <div class="card-actions">
+              <button class="btn gold sm" type="button" data-add="miel-1kg">Ajouter au panier</button>
+              <button class="link-btn" type="button" data-detail="miel-1kg">Voir en détail</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal data-product="rayon-400">
+          <button class="card-media" type="button" data-detail="rayon-400" aria-label="Voir le rayon de miel 400 g en grand">
+            <img src="assets/comb.webp" alt="Rayon de miel naturel DJALLON 400 g" width="860" height="1152" loading="lazy">
+          </button>
+          <div class="card-body">
+            <p class="tag">400 g · le brut</p>
+            <h3>Rayon de miel 400 g</h3>
+            <p class="price">95 000 GNF</p>
+            <p class="desc">Le morceau de cire tel quel, avec ses alvéoles. À croquer ou à laisser fondre.</p>
+            <div class="card-actions">
+              <button class="btn gold sm" type="button" data-add="rayon-400">Ajouter au panier</button>
+              <button class="link-btn" type="button" data-detail="rayon-400">Voir en détail</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. LIVRAISON & PAIEMENT -->
+    <section class="livraison" id="livraison" aria-labelledby="livTitle">
+      <header class="sec-head center" data-reveal>
+        <p class="kicker">Livraison &amp; paiement</p>
+        <h2 id="livTitle">Du pot <em>à ta porte</em></h2>
+      </header>
+      <div class="liv-grid">
+        <article data-reveal><span>01</span><h3>Conakry</h3><p class="strong">10 000 GNF</p><p>Livraison <b>offerte dès deux articles</b> commandés.</p></article>
+        <article data-reveal><span>02</span><h3>Régions de Guinée</h3><p class="strong">20 000 GNF</p><p>Kindia, Labé, Mamou, Kankan et les autres villes, par transporteur.</p></article>
+        <article data-reveal><span>03</span><h3>Paiement</h3><p class="strong">Au choix</p><p>Orange Money ou paiement à la livraison à Conakry. Le mode de paiement se confirme avec la boutique sur WhatsApp.</p></article>
+      </div>
+    </section>
+
+    <!-- 7. COMMANDE -->
+    <section class="commande" id="commande" aria-labelledby="cmdTitle">
+      <div class="cmd-copy">
+        <p class="kicker" data-reveal>Commander</p>
+        <h2 id="cmdTitle" data-reveal>Ta commande <em>en un message</em></h2>
+        <p data-reveal>Remplis tes coordonnées : le récapitulatif se calcule tout seul et le message WhatsApp part déjà écrit, il ne reste qu’à l’envoyer.</p>
+        <ul class="perks" data-reveal>
+          <li>Conakry : 10 000 GNF, offerte dès 2 articles</li>
+          <li>Régions : 20 000 GNF</li>
+          <li>Orange Money ou paiement à la livraison</li>
         </ul>
       </div>
-      <form class="order-form" id="orderForm" novalidate>
+      <form class="cmd-form" id="orderForm" novalidate>
         <div class="fields">
-          <label>Nom complet<input name="name" type="text" autocomplete="name" required placeholder="Aïssatou Diallo"></label>
-          <label>Téléphone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+224 6…"></label>
-          <label>Ville / quartier<input name="place" type="text" autocomplete="address-level2" required placeholder="Matam, Conakry"></label>
-          <label>Note (facultatif)<input name="note" type="text" placeholder="Sonne à l’entrée, après 18 h…"></label>
+          <label>Nom complet<input name="name" id="fName" type="text" autocomplete="name" required placeholder="Aïssatou Diallo"></label>
+          <label>Téléphone<input name="phone" id="fPhone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+224 6…"></label>
+          <label>Ville
+            <select name="city" id="fCity" required>
+              <option value="conakry">Conakry</option>
+              <option value="region">Région (Kindia, Labé, Mamou, Kankan…)</option>
+            </select>
+          </label>
+          <label>Adresse / quartier<input name="address" id="fAddr" type="text" autocomplete="street-address" required placeholder="Matam, près de la mosquée"></label>
+          <label class="full">Instructions (facultatif)<input name="note" id="fNote" type="text" placeholder="Sonne à l’entrée, après 18 h…"></label>
         </div>
-        <div class="summary">
+        <div class="recap">
           <h3>Ta commande</h3>
           <ul id="orderList"><li class="empty">Panier vide pour l’instant.</li></ul>
+          <p class="line"><span>Sous-total</span><b id="orderSub">0 GNF</b></p>
+          <p class="line"><span>Livraison</span><b id="orderShip">—</b></p>
           <p class="total"><span>Total</span><b id="orderTotal">0 GNF</b></p>
-          <p class="fine">Livraison ajoutée au moment de la confirmation (10 000 GNF à Conakry, offerte dès deux pots).</p>
+          <p class="fine" id="shipNote">Choisis ta ville pour calculer la livraison.</p>
         </div>
-        <button class="btn primary big" type="submit">Envoyer la commande sur WhatsApp</button>
+        <p class="form-err" id="formErr" role="alert" hidden></p>
+        <button class="btn gold big" type="submit">Passer ma commande</button>
+        <div class="wa-missing" id="waMissing" hidden>
+          <p><b>Numéro WhatsApp de la boutique non configuré.</b> Le message est prêt ci-dessous : copie-le et envoie-le à la boutique par WhatsApp. (À configurer une seule fois : <code>WHATSAPP_NUMBER</code> dans <code>assets/app.js</code>.)</p>
+          <textarea id="waText" readonly rows="6" aria-label="Message de commande prêt à envoyer"></textarea>
+          <button class="btn ghost sm" type="button" id="waCopy">Copier le message</button>
+        </div>
       </form>
+    </section>
+
+    <!-- 8. CONFIANCE -->
+    <section class="confiance" aria-label="Origine, livraison et paiement">
+      <div class="conf-grid">
+        <div data-reveal><p class="cf-k">Origine</p><p>Miel du Fouta Djallon, Guinée, récolté en pleine nature.</p></div>
+        <div data-reveal><p class="cf-k">Produits</p><p>Trois formats : 500 g, 1 kg et rayon de miel 400 g.</p></div>
+        <div data-reveal><p class="cf-k">Livraison</p><p>Conakry et toutes les régions de Guinée.</p></div>
+        <div data-reveal><p class="cf-k">Paiement</p><p>Orange Money ou à la livraison à Conakry.</p></div>
+      </div>
+    </section>
+
+    <!-- 9. FINAL -->
+    <section class="final" aria-labelledby="finTitle">
+      <div class="final-bg" aria-hidden="true"><img src="assets/img/final.webp" alt="" width="896" height="1200" loading="lazy"></div>
+      <div class="final-copy">
+        <p class="kicker" data-reveal>DJALLON</p>
+        <h2 id="finTitle" data-reveal>Le goût authentique <em>du Fouta Djallon</em></h2>
+        <p data-reveal>Faites entrer la richesse de la nature dans votre quotidien.</p>
+        <a class="btn gold big" href="#commande" data-reveal>Commander maintenant</a>
+      </div>
     </section>
   </main>
 
   <footer class="foot">
     <div class="foot-top">
-      <div>
-        <p class="foot-brand">DJALLON</p>
-        <p>Le miel des montagnes du Fouta Djallon.</p>
+      <div class="foot-brand-wrap">
+        <p class="foot-brand">DJALLON<span>.</span></p>
+        <p class="foot-slog">L’or pur des montagnes du Fouta Djallon.</p>
       </div>
-      <nav aria-label="Liens de pied de page">
-        <a href="#miel">Le miel</a><a href="#recolte">La récolte</a><a href="#livraison">Livraison</a><a href="#commander">Commander</a>
+      <nav aria-label="Boutique">
+        <p class="foot-k">Boutique</p>
+        <a href="#boutique">Miel 500 g</a><a href="#boutique">Miel 1 kg</a><a href="#boutique">Rayon 400 g</a>
+      </nav>
+      <nav aria-label="Découvrir">
+        <p class="foot-k">Découvrir</p>
+        <a href="#histoire">Histoire</a><a href="#origine">Origine</a><a href="#livraison">Livraison</a><a href="#commande">Commander</a>
+      </nav>
+      <nav aria-label="Contact">
+        <p class="foot-k">Contact</p>
+        <a href="#commande">WhatsApp</a>
+        <button class="foot-link" type="button" data-modal="legal">Mentions légales</button>
+        <button class="foot-link" type="button" data-modal="privacy">Confidentialité</button>
       </nav>
     </div>
     <p class="word" aria-hidden="true">DJALLON</p>
-    <div class="foot-bottom"><span>© 2026 DJALLON</span><span>Site conçu par KARBAL AI</span></div>
+    <div class="foot-bottom"><span>© 2026 DJALLON — Fouta Djallon, Guinée</span><span>Site conçu par KARBAL AI</span></div>
   </footer>
 
   <!-- PANIER -->
@@ -239,11 +292,38 @@
     <div class="drawer-head"><h2>Panier</h2><button type="button" id="cartClose" aria-label="Fermer le panier">Fermer</button></div>
     <ul class="cart-list" id="cartList"></ul>
     <div class="drawer-foot">
-      <p class="total"><span>Sous-total</span><b id="cartTotal">0 GNF</b></p>
-      <p class="fine">Livraison calculée à la confirmation.</p>
-      <a class="btn primary big" href="#commander" id="goOrder">Passer commande</a>
+      <p class="line"><span>Sous-total</span><b id="cartSub">0 GNF</b></p>
+      <p class="line"><span>Livraison Conakry</span><b id="cartShip">—</b></p>
+      <p class="total"><span>Total estimé</span><b id="cartTotal">0 GNF</b></p>
+      <p class="fine">Livraison offerte à Conakry dès 2 articles. Régions : 20 000 GNF.</p>
+      <a class="btn gold big" href="#commande" id="goOrder">Passer commande</a>
     </div>
   </aside>
+
+  <!-- FICHE PRODUIT -->
+  <div class="modal" id="pmodal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-x" type="button" id="pmClose" aria-label="Fermer">✕</button>
+      <div class="pm-media"><img id="pmImg" src="" alt="" width="860" height="1152"></div>
+      <div class="pm-body">
+        <p class="tag" id="pmTag"></p>
+        <h3 id="pmTitle"></h3>
+        <p class="price" id="pmPrice"></p>
+        <p id="pmDesc"></p>
+        <ul id="pmPoints"></ul>
+        <button class="btn gold big" type="button" id="pmAdd">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="lmodal" role="dialog" aria-modal="true" aria-labelledby="lmTitle" hidden>
+    <div class="modal-card text">
+      <button class="modal-x" type="button" id="lmClose" aria-label="Fermer">✕</button>
+      <h3 id="lmTitle"></h3>
+      <div id="lmBody"></div>
+    </div>
+  </div>
+
   <div class="scrim" id="scrim"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
