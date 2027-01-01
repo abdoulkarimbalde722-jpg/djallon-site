@@ -1,0 +1,46 @@
+/* DJALLON — compatibilité iOS (Safari, iPhone) & Android (Chrome, Samsung Internet) */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{overflow-x:hidden;-webkit-tap-highlight-color:transparent;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+img{-webkit-user-drag:none;user-drag:none}
+a,button,.card-media{touch-action:manipulation}
+
+/* 100vh iOS : barre d'adresse qui bouge -> vh en secours, puis svh/dvh si supportés */
+.hero{min-height:100vh;min-height:100svh}
+.lb{height:100vh;height:100dvh}
+.modal-card{max-height:92vh;max-height:92svh}
+.pm-media img{max-height:52vh;max-height:52svh}
+
+/* inset -> top/right/bottom/left (Safari < 14.1, Chrome < 87) */
+.hero-bg,.hero-veil,#gl,.scrim,.modal{top:0;right:0;bottom:0;left:0}
+
+/* backdrop-filter : préfixe -webkit- */
+.duo-media figcaption,.scrim,.modal{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+
+/* claviers iOS : plus de zoom automatique au focus (police >= 16px) */
+@media(max-width:760px){
+  input,select,textarea{font-size:16px}
+  .toast{bottom:calc(22px + env(safe-area-inset-bottom,0px))}
+}
+
+/* zones sûres (encoche / barre gestuelle) */
+.nav,header{padding-left:max(var(--pad,20px),env(safe-area-inset-left,0px));padding-right:max(var(--pad,20px),env(safe-area-inset-right,0px))}
+.lb-x{top:calc(14px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px))}
+
+/* aspect-ratio absent (Safari < 15, vieux Android) : ratio tenu par padding */
+@supports not (aspect-ratio:1/1){
+  .card-media,.g-item{position:relative;height:0;padding-bottom:125%;display:block}
+  .card-media img,.g-item img{position:absolute;top:0;left:0;width:100%;height:100%}
+  .g-item.sq{padding-bottom:100%}
+  .g-item.wide{padding-bottom:68.75%}
+  .g-item.tall{padding-bottom:146%}
+  .g-strip .g-item{padding-bottom:133%}
+  .rec-media img,.rec-inline img,.duo-media img{aspect-ratio:auto}
+}
+
+/* poussière d'or dans le héro (remplace les particules WebGL quand il n'y a pas de WebGL) */
+.hero-dust{position:absolute;top:0;right:0;bottom:0;left:0;z-index:2;pointer-events:none;overflow:hidden;display:none}
+body.no-webgl .hero-dust{display:block}
+.hero-dust i{position:absolute;top:50%;left:50%;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;opacity:.55;background-image:radial-gradient(circle at 20% 30%,rgba(255,220,150,.9) 0 1.4px,transparent 1.8px),radial-gradient(circle at 70% 60%,rgba(255,220,150,.7) 0 1.6px,transparent 2px),radial-gradient(circle at 45% 82%,rgba(255,238,196,.65) 0 1.2px,transparent 1.6px),radial-gradient(circle at 86% 16%,rgba(255,214,140,.7) 0 1.5px,transparent 1.9px);background-size:140px 140px,200px 200px,180px 180px,240px 240px;animation:dust 42s linear infinite;-webkit-animation:dust 42s linear infinite}
+.hero-dust i:nth-child(2){opacity:.4;background-size:170px 170px,230px 230px,150px 150px,270px 270px;animation-duration:62s;animation-direction:reverse;-webkit-animation-duration:62s;-webkit-animation-direction:reverse}
+@media(prefers-reduced-motion:reduce){.hero-dust i{animation:none;-webkit-animation:none}}
